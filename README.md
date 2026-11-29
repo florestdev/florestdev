@@ -1,3 +1,7 @@
+
+<img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/17fa00cb-94e9-4096-84f3-aba8bf92f045" />
+
+
 # FlorestOne4185 / FlorestDevelopment
 Florest is a russian programmer, engineer and Minecraft-modder.
 First projects: discord bots, telegram bots, kivy applications.
