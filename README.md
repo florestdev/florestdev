@@ -24,7 +24,7 @@ Name: Kirill
 -----------------
 
 # Social
-My main site is https://florestone4185.ru and mail is hello@florestone4185.ru
+My main site is https://florest.dev and mail is hello@florest.dev
 Write if you want.
 -----------------
 
